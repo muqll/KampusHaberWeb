@@ -13,6 +13,13 @@
 </header>
 <nav id="menu"></nav>
 <main id="icerik"></main>
+<section id="harita"><h2>Sistem haritası <span lang="ar" dir="rtl">خريطة النظام</span></h2><div class="kutu"><b>Sayfa ve görünüm</b><span lang="ar" dir="rtl">الصفحة والتصميم</span><code>index.html · css/style.css</code></div><div class="ok">↓ yükler / يحمّل</div><div class="kutu"><b>Uygulama: olaylar ve ekran</b><span lang="ar" dir="rtl">التطبيق: الأحداث والعرض</span><code>app/KampusHaberApp.js → app/Arayuz.js</code></div><div class="ok">↓ çağırır / يستدعي</div><div class="kutu"><b>Servisler: iş kuralları</b><span lang="ar" dir="rtl">الخدمات: قواعد العمل</span><code>service/ GirisServisi.js · IcerikServisi.js · OnayServisi.js · RaporServisi.js</code></div><div class="ok">↓ okur ve yazar / تقرأ وتكتب</div><div class="kutu"><b>Depo: veri saklama</b><span lang="ar" dir="rtl">المستودع: حفظ البيانات</span><code>repository/Depo.js ⇄ localStorage</code></div><div class="ok">↓ nesne oluşturur / ينشئ الكائنات</div><div class="kutu"><b>Modeller</b><span lang="ar" dir="rtl">النماذج</span><code>model/user.js · model/content.js</code></div><div class="kutu"><b>Ortak yardımcılar (tüm katmanlar kullanır)</b><span lang="ar" dir="rtl">أدوات مشتركة تستعملها كل الطبقات</span><code>util/Yardimci.js · exception/KampusException.js</code></div></section>
+<dialog id="uyari">
+  <p lang="tr">Bu sayfa yalnızca eğitim ve alıştırma amaçlıdır. Üniversitenin resmî sitesi değildir.</p>
+  <p lang="ar" dir="rtl">هذه الصفحة للتدريب فقط، وليست الموقع الرسمي للجامعة.</p>
+  <button type="button" autofocus onclick="this.closest('dialog').close()">Geç · تخطي</button>
+</dialog>
+<script>document.getElementById('uyari').showModal()</script>
 <dialog id="pencere"></dialog>
 <div id="mesaj" role="status"></div>
 <script src="js/exception/KampusException.js"></script>
