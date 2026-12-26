@@ -26,9 +26,6 @@ pre{background:#fff;padding:16px;white-space:pre-wrap}
 #mesaj:empty{display:none}
 #mesaj.hata{background:var(--acil)}
 #uyari{text-align:center;font-size:18px}
-#harita{max-width:880px;margin:40px auto;padding:0 16px;text-align:center}
+#harita{max-width:1000px;margin:40px auto;padding:0 16px;text-align:center}
 #harita h2 span{display:block;font-size:16px}
-.kutu{display:grid;gap:2px;background:var(--kart);border:2px solid var(--lacivert);border-radius:8px;padding:12px}
-.kutu code{direction:ltr;overflow-wrap:anywhere;color:var(--vurgu)}
-.kutu:last-child{margin-top:16px;border-style:dashed}
-.ok{color:var(--soluk);padding:6px;font-size:14px}
+#harita img{width:100%;background:#fff;border:1px solid #c5d3dc;border-radius:8px}
